@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Hafsa Ali Blogger — Digital Marketing</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --pink:#ff6fa3;
+      --blue:#2b79ff;
+      --soft-blue:#dce8ff;
+      --white:#ffffff;
+      --muted:#65748b;
+      --radius:14px;
+      --glass: rgba(255,255,255,0.55);
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--soft-blue) 0%, #fff 60%);color:#123;padding:20px}
+    .container{max-width:1100px;margin:40px auto;padding:28px;background:linear-gradient(135deg,rgba(255,255,255,0.85), rgba(255,255,255,0.9));border-radius:20px;box-shadow:0 10px 30px rgba(43,121,255,0.08)}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:64px;height:64px;border-radius:14px;background:linear-gradient(135deg,var(--pink),var(--blue));display:flex;align-items:center;justify-content:center;color:var(--white);font-weight:800;font-size:20px;box-shadow:0 6px 18px rgba(43,121,255,0.12)}
+    .brand h1{margin:0;font-size:20px}
+    .brand p{margin:0;font-size:13px;color:var(--muted)}
+
+    nav{display:flex;gap:10px;align-items:center}
+    nav a{padding:10px 14px;border-radius:12px;text-decoration:none;color:#123;font-weight:600}
+    nav a.cta{background:linear-gradient(90deg,var(--pink),var(--blue));color:white;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:28px;align-items:center}
+    .hero-left h2{font-size:34px;margin:0 0 12px 0}
+    .hero-left p{color:var(--muted);margin:0 0 18px}
+    .cta-row{display:flex;gap:12px}
+    .btn{padding:12px 16px;border-radius:12px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--pink);color:white}
+    .btn-outline{background:transparent;border:2px solid var(--blue);color:var(--blue)}
+
+    .card{background:var(--white);border-radius:16px;padding:18px;box-shadow:0 8px 30px rgba(17,24,39,0.06)}
+    .hero-right .avatar{width:100%;height:300px;border-radius:12px;background:linear-gradient(135deg,var(--blue),var(--pink));display:flex;align-items:center;justify-content:center;color:white;font-size:20px;font-weight:700}
+
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+    .service{padding:18px;border-radius:12px;background:linear-gradient(180deg,rgba(43,121,255,0.06),rgba(255,111,162,0.03));min-height:120px}
+    .service h3{margin:8px 0}
+
+    .portfolio{margin-top:26px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .work{min-height:140px;border-radius:12px;padding:12px;background:linear-gradient(135deg,#fff,rgba(255,255,255,0.9));border:1px solid rgba(17,24,39,0.04)}
+
+    footer{margin-top:28px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .contact-card{display:flex;flex-direction:column;gap:8px}
+
+    /* responsive */
+    @media (max-width:920px){
+      .hero{grid-template-columns:1fr}
+      .services{grid-template-columns:repeat(2,1fr)}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:560px){
+      .services{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      header{flex-direction:column;align-items:flex-start}
+    }
+
+    /* small helper styles */
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(43,121,255,0.08);font-weight:600}
+
+    /* buttons clickable focus */
+    button:focus, a:focus{outline:3px solid rgba(43,121,255,0.12);outline-offset:3px}
+
+    /* contact form */
+    .contact-form{display:grid;gap:10px}
+    input,textarea{padding:10px;border-radius:10px;border:1px solid rgba(17,24,39,0.06)}
+    textarea{min-height:110px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">HA</div>
+        <div>
+          <h1>Hafsa Ali Blogger</h1>
+          <p class="muted">Digital Marketing Specialist</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h2>Grow your brand with smart digital marketing</h2>
+        <p>I'm Hafsa — a results-driven digital marketer based in Khanpur, Pakistan. I help small businesses and creators increase visibility, leads, and sales using modern strategies.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary" onclick="hireMe()">Hire Me</button>
+          <a class="btn btn-outline" href="#portfolio">See Work</a>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+          <div class="card" style="display:flex;gap:12px;align-items:center">
+            <div style="width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--pink),var(--blue));display:flex;align-items:center;justify-content:center;color:white;font-weight:700">DM</div>
+            <div>
+              <div style="font-weight:700">Full-service digital marketing</div>
+              <div class="muted" style="font-size:13px">Social ads • Content • SEO • Analytics</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="avatar card">
+          <div style="text-align:center;padding:18px">
+            <div style="font-size:22px;font-weight:800">Hafsa Ali</div>
+            <div class="muted">Khanpur, Pakistan</div>
+            <div style="margin-top:12px">
+              <a href="mailto:alihafsa775@gmail.com" style="text-decoration:none"><button class="btn btn-primary">Email Me</button></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services" aria-label="Services offered">
+      <div class="service card">
+        <h3>Social Media Ads</h3>
+        <p class="muted">Facebook & Instagram campaigns that scale.</p>
+        <div style="margin-top:12px"><button class="btn btn-outline" onclick="openService('Social Media Ads')">Learn more</button></div>
+      </div>
+      <div class="service card">
+        <h3>Content Strategy</h3>
+        <p class="muted">Planning, creation and calendar for consistent growth.</p>
+        <div style="margin-top:12px"><button class="btn btn-outline" onclick="openService('Content Strategy')">Learn more</button></div>
+      </div>
+      <div class="service card">
+        <h3>SEO & Analytics</h3>
+        <p class="muted">On-page SEO, reporting and conversion optimization.</p>
+        <div style="margin-top:12px"><button class="btn btn-outline" onclick="openService('SEO & Analytics')">Learn more</button></div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+      <h3 style="margin:6px 0">Selected Work</h3>
+      <div class="grid">
+        <div class="work card">
+          <strong>Client A — Social Growth</strong>
+          <p class="muted">+420% engagement in 3 months using targeted content.</p>
+        </div>
+        <div class="work card">
+          <strong>Client B — Lead Gen</strong>
+          <p class="muted">High-converting funnel & ad optimization.</p>
+        </div>
+        <div class="work card">
+          <strong>Client C — SEO</strong>
+          <p class="muted">Improved organic traffic with on-page fixes.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="contact-card card" id="contact">
+        <h3>Contact</h3>
+        <div><strong>Email:</strong> <a href="mailto:alihafsa775@gmail.com">alihafsa775@gmail.com</a></div>
+        <div><strong>Address:</strong> Khanpur, Pakistan</div>
+        <div style="margin-top:8px">
+          <form class="contact-form" onsubmit="sendForm(event)">
+            <input type="text" id="name" placeholder="Your name" required />
+            <input type="email" id="email" placeholder="Your email" required />
+            <textarea id="message" placeholder="Message" required></textarea>
+            <div style="display:flex;gap:8px">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <button type="button" class="btn" onclick="window.location.href='mailto:alihafsa775@gmail.com?subject=Inquiry from website'">Mail Direct</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="card" style="min-width:220px">
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div><strong>Quick Links</strong></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <a href="#services">Services</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+          </div>
+          <div style="margin-top:6px;color:var(--muted);font-size:13px">© Hafsa Ali Blogger</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    function hireMe(){
+      window.location.href = 'mailto:alihafsa775@gmail.com?subject=Hiring%20Hafsa%20Ali%20for%20Digital%20Marketing';
+    }
+
+    function openService(name){
+      alert(name + '\n\nThank you for your interest! Click Mail Direct in the contact section to send a message.');
+      document.querySelector('a[href="#contact"]').scrollIntoView({behavior:'smooth'});
+    }
+
+    function sendForm(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name||!email||!message){alert('Please fill all fields.');return}
+      const body = encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+message);
+      window.location.href = `mailto:alihafsa775@gmail.com?subject=Website%20Inquiry%20from%20${encodeURIComponent(name)}&body=${body}`;
+    }
+  </script>
+</body>
+</html>

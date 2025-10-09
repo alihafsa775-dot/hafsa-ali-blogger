@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UJ Solar Energy</title>
+  <style>
+    :root{
+      --green:#1f8a4d;
+      --green-2:#2fb56a;
+      --yellow:#ffd166;
+      --white:#ffffff;
+      --dark:#0b2e1d;
+      --container:1100px;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:linear-gradient(180deg,var(--green),#0e462b);color:var(--white);}
+    .wrap{max-width:var(--container);margin:0 auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo img{width:64px;height:64px;border-radius:50%;box-shadow:0 0 12px rgba(0,0,0,0.3)}
+    .brand h1{margin:0;font-size:22px;color:var(--yellow)}
+    nav a{margin-left:14px;text-decoration:none;color:var(--white);font-weight:600}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:28px}
+    .hero-card{background:rgba(255,255,255,0.08);padding:28px;border-radius:16px;backdrop-filter:blur(6px)}
+    .kicker{display:inline-block;padding:6px 10px;background:var(--yellow);color:var(--dark);border-radius:999px;font-weight:700;font-size:12px}
+    .headline{font-size:32px;margin:10px 0 8px;color:var(--white)}
+    .lead{color:#e4e4e4;margin-bottom:18px;line-height:1.6}
+
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;gap:10px;align-items:center;padding:12px 16px;border-radius:10px;text-decoration:none;font-weight:700;transition:0.3s}
+    .btn-primary{background:var(--yellow);color:var(--dark)}
+    .btn-primary:hover{background:#ffe07a}
+    .btn-outline{border:2px solid var(--yellow);color:var(--yellow);background:transparent}
+    .btn-outline:hover{background:rgba(255,255,255,0.1)}
+
+    .visual img{width:100%;border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,0.25)}
+
+    /* FEATURES */
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+    .feature{background:rgba(255,255,255,0.08);padding:16px;border-radius:12px;text-align:center}
+    .feature h4{margin:8px 0;color:var(--yellow)}
+    .feature div{color:#e6e6e6}
+
+    /* CONTACT */
+    .contact{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-top:22px;background:rgba(255,255,255,0.08);padding:18px;border-radius:12px}
+    .contact .info{line-height:1.6;color:var(--white)}
+    .contact a{display:inline-block;text-decoration:none;color:var(--dark);background:var(--yellow);padding:10px 14px;border-radius:10px;font-weight:700}
+
+    footer{margin-top:28px;text-align:center;color:#ccc;font-size:14px}
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">
+          <img src="https://img.icons8.com/fluency/96/solar-panel.png" alt="UJ Solar Logo" />
+        </div>
+        <div>
+          <h1>UJ Solar Energy</h1>
+          <div style="color:#eee;font-size:13px">Clean power • Panels & Inverters • Khanpur, Pakistan</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-card">
+        <span class="kicker">Solar Solutions</span>
+        <h2 class="headline">Reliable solar panels & inverters for your home and business</h2>
+        <p class="lead">UJ Solar Energy delivers efficient solar systems — panels, inverters and full installation. Save on bills, get backup power, and switch to clean energy today.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://wa.me/933024456409?text=Assalamualaikum%20UJ%20Solar%20Energy,%20I%20want%20information%20about%20your%20solar%20systems" target="_blank">Message on WhatsApp</a>
+          <a class="btn btn-outline" href="mailto:usmanjamjamal@gmail.com">Email Us</a>
+        </div>
+
+        <div class="features">
+          <div class="feature">
+            <img src="https://img.icons8.com/fluency/96/solar-panel.png" alt="Panel" />
+            <h4>Solar Panels</h4>
+            <div>High-efficiency poly/mono panels with strong warranties.</div>
+          </div>
+          <div class="feature">
+            <img src="https://img.icons8.com/color/96/inverter.png" alt="Inverter" />
+            <h4>Inverters</h4>
+            <div>Reliable string and hybrid inverters for any setup.</div>
+          </div>
+          <div class="feature">
+            <img src="https://img.icons8.com/color/96/maintenance.png" alt="Installation" />
+            <h4>Installation</h4>
+            <div>Professional installation and after-sales support.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="visual">
+        <img src="https://images.unsplash.com/photo-1508514177221-188b1cf16e9d" alt="Solar panels in field" />
+      </div>
+    </section>
+
+    <section id="products" style="margin-top:28px">
+      <h3 style="margin:6px 0;color:var(--yellow)">Our Products</h3>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px">
+        <div style="padding:16px;border-radius:12px;background:rgba(255,255,255,0.08)">
+          <strong style="color:var(--yellow)">Mono-crystalline Panels</strong>
+          <p style="margin:8px 0 0;color:#eaeaea">High efficiency, ideal for limited roof space.</p>
+        </div>
+        <div style="padding:16px;border-radius:12px;background:rgba(255,255,255,0.08)">
+          <strong style="color:var(--yellow)">Poly-crystalline Panels</strong>
+          <p style="margin:8px 0 0;color:#eaeaea">Cost effective and reliable for larger installations.</p>
+        </div>
+        <div style="padding:16px;border-radius:12px;background:rgba(255,255,255,0.08)">
+          <strong style="color:var(--yellow)">Hybrid Inverters</strong>
+          <p style="margin:8px 0 0;color:#eaeaea">Works with batteries and grid for backup and savings.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <div class="contact">
+        <div class="info">
+          <div style="font-weight:800;font-size:16px;color:var(--yellow)">Get a free quote</div>
+          <div>Address: Khanpur, Pakistan</div>
+          <div>Email: <a href="mailto:usmanjamjamal@gmail.com" style="color:var(--yellow)">usmanjamjamal@gmail.com</a></div>
+          <div>Phone/WhatsApp: <a href="https://wa.me/933024456409" target="_blank" style="color:var(--yellow)">+93 302 4456409</a></div>
+        </div>
+        <div>
+          <a href="https://wa.me/933024456409?text=Hello%20UJ%20Solar%20Energy,%20please%20send%20me%20a%20quote" target="_blank">Message on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> UJ Solar Energy — All rights reserved.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
